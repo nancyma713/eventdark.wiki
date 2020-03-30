@@ -21,7 +21,6 @@
 | `id` | integer | not null, primary key |
 | `owner_id` | integer | not null, indexed, foreign key |
 | `category_id` | integer | not null, indexed, foreign key |
-| `user_id` | integer | not null, indexed, foreign key |
 | `title` | string | not null |
 | `description` | text | not null |
 | `price` | integer | not null |
@@ -30,7 +29,24 @@
 | `updated at` | datetime | not null |
 * events belong to categories, referenced by `category_id`
 * events belong to an event creator, referenced by `owner_id`
-* events belong to a user who registered, bought tickets, or bookmarked it, referenced by `user_id`
+
+### `registrations`
+| column name | data type | details |
+| :--- | :---| :--- |
+| `user_id` | integer | not null, primary key |
+| `event_id` | integer | not null, primary key |
+| `created at` | datetime | not null |
+| `updated at` | datetime | not null |
+* registrations belong to a user who registered/bought tickets
+
+### `bookmarks`
+| column name | data type | details |
+| :--- | :---| :--- |
+| `user_id` | integer | not null, primary key |
+| `event_id` | integer | not null, primary key |
+| `created at` | datetime | not null |
+| `updated at` | datetime | not null |
+* bookmarks belong to a user who bookmarked an event
 
 ### `categories`
 | column name | data type | details |
