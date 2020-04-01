@@ -20,11 +20,11 @@ Eventdark, an Eventbrite clone, is an application that allows users to browse ev
 
 ### 5. Categories
 * Users can browse by categories such as Online Events, Food & Drink, Health & Wellness, and more
-* A landing page contains the most popular events from some top categories
+* Splash page contains the most popular events from top categories
 
 ### 6. Bookmarking events
-* Logged in users can save events for purchase or signup later
-* Logged in users will have a list of bookmarked events on their profile
+* Logged in users can "like" events for later purchase
+* Logged in users will have a list of "liked" events on their profile
 
 ### 7. Production README
 
