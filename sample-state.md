@@ -51,6 +51,7 @@
   },
   ui: {
     loading: true/false,
+    modals: purchaseModal,
   },
   errors: {
     signup: ["Please enter a valid email address"],
