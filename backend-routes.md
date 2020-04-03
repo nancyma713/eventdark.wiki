@@ -17,7 +17,7 @@
 * `GET /api/events/:event_id` - returns an event
 * `POST /api/events` - create an event
 * `PATCH /api/events/:event_id` - edit an event
-* `DELETE /api/events:event_id` - delete an event
+* `DELETE /api/events/:event_id` - delete an event
 
 ### `bookmarks`
 * `POST /api/events/:event_id/bookmarks` - bookmark an event
