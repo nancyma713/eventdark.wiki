@@ -13,14 +13,14 @@ The following routes, defined in `App`, will render components between `NavBar` 
 - `/signin`
     - `SessionForm`
 - `/signin/signup`
-    - `SessionForm`
+    - `SignUpForm`
 - `/signin/login`
     - `SessionForm`
 - `/users/:userId`
     - `Profile Component`
     - `EventIndex`
         - `EventIndexItem`
-- `/users/:userId/favorites/events`
+- `/users/:userId/bookmarks/events`
     - `EventIndex`
         - `EventIndexItem`
 - `/create`
