@@ -11,7 +11,7 @@ Eventdark, an Eventbrite clone, is an application that allows users who love the
 
 ### 3. Events (04/09/20, 2 days)
 * Logged in users can create events
-* Users can browse lists of events, and filter/sort by date and category
+* Users can browse lists of events and filter by category
 * Each event will have a description
 
 ### 4. Registration and Tickets (04/10/20, 1 day)
