@@ -6,55 +6,62 @@
         id: 1,
         title: "The Magicians",
         description: "Nothing around us is as it seems...and neither is the magic you think you know.",
-        date: 2021/12/02 11:11:11,
-        price: 69.99,
+        startDate: 2021/12/02 11:11:11,
+        endDate: 2021/12/03 01:11:11,
         ownerId: 1,
-        categoryId: 1,
+        category: Entertainment,
       },
       2: {
         id: 2,
         title: "Excision feat. The Evolution",
         description: "Are you ready to break your necks?",
-        date: 2021/03/08 23:00:00,
-        price: 49.99,
+        startDate: 2021/03/08 23:00:00,
+        endDate: 2021/03/09 04:00:00,
         ownerId: 2,
-        categoryId: 1,
+        category: Music,
       },
       3: {
         id: 3,
         title: "A Night of Terror: Pandemic",
         description: "Escape a dark, eerie mansion as the world is overrun by zombies.",
-        date: 2021/10/31 21:00:00,
-        price: 39.99,
+        startDate: 2021/10/31 21:00:00,
+        endDate: 2021/10/31 23:00:00,
         ownerId: 3,
-        categoryId: 2,
+        category: Activities,
       }
     },
     users: {
       1: {
         id: 1,
+        firstName: Clifford,
+        lastName: the Big Red Dog,
         email: "dogs@dogs.com",
+        eventIds: [1, 2],
       },
       2: {
         id: 2,
+        firstName: Bob,
+        lastName: Scares,
         email: "headzombie@zombies.com",
         hostedEventIds: [3],
+        eventIds: [2, 3],
       }
-    },
-    categories: {
-      1: {
-        id: 1,
-        name: "Music and Entertainment",
-        eventIds: [1, 2, 3]
+      3: {
+        id: 3,
+        firstName: Jeff,
+        lastName: Abel,
+        email: "excision@headbangers.com",
+        hostedEventIds: [2],
+        eventIds: [2],
       }
     }
   },
   ui: {
-    loading: true/false,
-    modals: purchaseModal,
+    loading: true,
+    modals: 'registrationModal',
   },
   errors: {
-    signup: ["Please enter a valid email address"],
+    signup: ["Please enter a valid email address"], ["Password must be a minimum of 6 characters"],
     login: ["Incorrect password"],
   },
   session: { currentUserId: 1 }
