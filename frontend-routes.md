@@ -29,6 +29,3 @@ The following routes, defined in `App`, will render components between `NavBar` 
     - `EventShow`
 - `/events/:eventId/edit`
     - `EventForm`
-- `/all-events`
-    - `EventIndex`
-        - `EventIndexItem`
