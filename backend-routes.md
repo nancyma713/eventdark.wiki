@@ -5,7 +5,7 @@
 
 ## API Endpoints
 ### `users`
-* `GET /api/users` - returns the user information of purchased tickets and likes
+* `GET /api/users/:id` - returns the user information of purchased tickets and likes
 * `POST /api/users` - sign up
 
 ### `session`
@@ -20,5 +20,5 @@
 * `DELETE /api/events:event_id` - delete an event
 
 ### `bookmarks`
-* `POST /api/events/:event_id/likes` - bookmark an event
-* `DELETE /api/events/:event_id/likes` - unbookmark an event
+* `POST /api/events/:event_id/bookmarks` - bookmark an event
+* `DELETE /api/events/:event_id` - unbookmark an event
