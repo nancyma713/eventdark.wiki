@@ -36,7 +36,8 @@
         firstName: Clifford,
         lastName: the Big Red Dog,
         email: "dogs@dogs.com",
-        eventIds: [1, 2],
+        registeredEventIds: [1, 2],
+        bookmarkedEventIds: [3],
       },
       2: {
         id: 2,
@@ -44,7 +45,8 @@
         lastName: Scares,
         email: "headzombie@zombies.com",
         hostedEventIds: [3],
-        eventIds: [2, 3],
+        registeredEventIds: [2, 3],
+        bookmarkedEventIds: [1],
       }
       3: {
         id: 3,
@@ -52,7 +54,7 @@
         lastName: Abel,
         email: "excision@headbangers.com",
         hostedEventIds: [2],
-        eventIds: [2],
+        registeredEventIds: [2],
       }
     }
   },
