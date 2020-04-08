@@ -11,11 +11,11 @@ The following routes, defined in `App`, will render components between `NavBar` 
 - `/`
     - `Splash`
 - `/signin`
-    - `SessionForm`
+    - `SigninForm`
 - `/signin/signup`
     - `SignUpForm`
 - `/signin/login`
-    - `SessionForm`
+    - `LoginForm`
 - `/users/:userId`
     - `Profile Component`
     - `EventIndex`
